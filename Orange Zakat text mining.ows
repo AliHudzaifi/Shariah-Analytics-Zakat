@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scheme version="2.0" title="" description="">
+	<nodes>
+		<node id="0" name="Create Corpus" qualified_name="orangecontrib.text.widgets.owcreatecorpus.OWCreateCorpus" project_name="Orange3-Text" version="" title="Create Corpus" position="(76.0, 255.0)" />
+		<node id="1" name="Topic Modelling" qualified_name="orangecontrib.text.widgets.owtopicmodeling.OWTopicModeling" project_name="Orange3-Text" version="" title="Topic Modelling" position="(321.0, 102.0)" />
+		<node id="2" name="Corpus to Network" qualified_name="orangecontrib.text.widgets.owcorpustonetwork.OWCorpusToNetwork" project_name="Orange3-Text" version="" title="Corpus to Network" position="(282.0, 323.0)" />
+		<node id="3" name="Preprocess Text" qualified_name="orangecontrib.text.widgets.owpreprocess.OWPreprocess" project_name="Orange3-Text" version="" title="Preprocess Text" position="(191.0, 179.0)" />
+		<node id="4" name="Network Explorer" qualified_name="orangecontrib.network.widgets.OWNxExplorer.OWNxExplorer" project_name="Orange3-Network" version="" title="Network Explorer" position="(442.0, 325.0)" />
+		<node id="5" name="Word Cloud" qualified_name="orangecontrib.text.widgets.owwordcloud.OWWordCloud" project_name="Orange3-Text" version="" title="Word Cloud" position="(401.0, 174.0)" />
+		<node id="6" name="Save Data" qualified_name="Orange.widgets.data.owsave.OWSave" project_name="Orange3" version="" title="Save Data" position="(535.0, 154.0)" />
+		<node id="7" name="Save Network" qualified_name="orangecontrib.network.widgets.OWNxSave.OWNxSave" project_name="Orange3-Network" version="" title="Save Network" position="(616.0, 334.0)" />
+	</nodes>
+	<links>
+		<link id="0" source_node_id="0" sink_node_id="3" source_channel="Corpus" sink_channel="Corpus" enabled="true" source_channel_id="corpus" sink_channel_id="corpus" />
+		<link id="1" source_node_id="3" sink_node_id="1" source_channel="Corpus" sink_channel="Corpus" enabled="true" source_channel_id="corpus" sink_channel_id="corpus" />
+		<link id="2" source_node_id="2" sink_node_id="4" source_channel="Node Data" sink_channel="Node Data" enabled="true" source_channel_id="items" sink_channel_id="node_data" />
+		<link id="3" source_node_id="3" sink_node_id="2" source_channel="Corpus" sink_channel="Corpus" enabled="true" source_channel_id="corpus" sink_channel_id="corpus" />
+		<link id="4" source_node_id="2" sink_node_id="4" source_channel="Network" sink_channel="Network" enabled="true" source_channel_id="network" sink_channel_id="network" />
+		<link id="5" source_node_id="3" sink_node_id="5" source_channel="Corpus" sink_channel="Corpus" enabled="true" source_channel_id="corpus" sink_channel_id="corpus" />
+		<link id="6" source_node_id="5" sink_node_id="6" source_channel="Word Counts" sink_channel="Data" enabled="true" source_channel_id="word_counts" sink_channel_id="data" />
+		<link id="7" source_node_id="4" sink_node_id="7" source_channel="Remaining sub-network" sink_channel="Network" enabled="true" source_channel_id="unselected_subgraph" sink_channel_id="network" />
+	</links>
+	<annotations />
+	<thumbnail />
+	<node_properties>
+		<properties node_id="0" format="literal">{'auto_commit': False, 'controlAreaVisible': True, 'language': 'Arabic', 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\xff\xff\xff\xff\xff\xff\xff\xf8\x00\x00\x05V\x00\x00\x02\xd8\x00\x00\x00\x00\x00\x00\x00\x17\x00\x00\x05U\x00\x00\x02\xd7\x00\x00\x00\x00\x02\x00\x00\x00\x05V\x00\x00\x00\x00\x00\x00\x00\x17\x00\x00\x05U\x00\x00\x02\xd7', 'texts': [('Zakat Ayah', 'وأقيموا الصلاة وآتوا الزكاة واركعوا مع الراكعين\nوإذ أخذنا ميثاق بني إسرائيل لا تعبدون إلا الله وبالوالدين إحسانا وذي القربى واليتامى والمساكين وقولوا للناس حسنا وأقيموا الصلاة وآتوا الزكاة ثم توليتم إلا قليلا منكم وأنتم معرضون\nوأقيموا الصلاة وآتوا الزكاة وما تقدموا لأنفسكم من خير تجدوه عند الله إن الله بما تعملون بصير\nليس البر أن تولوا وجوهكم قبل المشرق والمغرب ولكن البر من آمن بالله واليوم الآخر والملائكة والكتاب والنبيين وآتى المال على حبه ذوي القربى واليتامى والمساكين وابن السبيل والسائلين وفي الرقاب وأقام الصلاة وآتى الزكاة والموفون بعهدهم إذا عاهدوا والصابرين في البأساء والضراء وحين البأس أولئك الذين صدقوا وأولئك هم المتقون\nإن الذين آمنوا وعملوا الصالحات وأقاموا الصلاة وآتوا الزكاة لهم أجرهم عند ربهم ولا خوف عليهم ولا هم يحزنون\nألم تر إلى الذين قيل لهم كفوا أيديكم وأقيموا الصلاة وآتوا الزكاة فلما كتب عليهم القتال إذا فريق منهم يخشون الناس كخشية الله أو أشد خشية وقالوا ربنا لم كتبت علينا القتال لولا أخرتنا إلى أجل قريب قل متاع الدنيا قليل والآخرة خير لمن اتقى ولا تظلمون فتيلا\nلكن الراسخون في العلم منهم والمؤمنون يؤمنون بما أنزل إليك وما أنزل من قبلك والمقيمين الصلاة والمؤتون الزكاة والمؤمنون بالله واليوم الآخر أولئك سنؤتيهم أجرا عظيما\nولقد أخذ الله ميثاق بني إسرائيل وبعثنا منهم اثني عشر نقيبا وقال الله إني معكم لئن أقمتم الصلاة وآتيتم الزكاة وآمنتم برسلي وعزرتموهم وأقرضتم الله قرضا حسنا لأكفرن عنكم سيئاتكم ولأدخلنكم جنات تجري من تحتها الأنهار فمن كفر بعد ذلك منكم فقد ضل سواء السبيل\nإنما وليكم الله ورسوله والذين آمنوا الذين يقيمون الصلاة ويؤتون الزكاة وهم راكعون\nواكتب لنا في هذه الدنيا حسنة وفي الآخرة إنا هدنا إليك قال عذابي أصيب به من أشاء ورحمتي وسعت كل شيء فسأكتبها للذين يتقون ويؤتون الزكاة والذين هم بآياتنا يؤمنون\nفإذا انسلخ الأشهر الحرم فاقتلوا المشركين حيث وجدتموهم وخذوهم واحصروهم واقعدوا لهم كل مرصد فإن تابوا وأقاموا الصلاة وآتوا الزكاة فخلوا سبيلهم إن الله غفور رحيم\nفإن تابوا وأقاموا الصلاة وآتوا الزكاة فإخوانكم في الدين ونفصل الآيات لقوم يعلمون\nإنما يعمر مساجد الله من آمن بالله واليوم الآخر وأقام الصلاة وآتى الزكاة ولم يخش إلا الله فعسى أولئك أن يكونوا من المهتدين\nوالمؤمنون والمؤمنات بعضهم أولياء بعض يأمرون بالمعروف وينهون عن المنكر ويقيمون الصلاة ويؤتون الزكاة ويطيعون الله ورسوله أولئك سيرحمهم الله إن الله عزيز حكيم\nفأردنا أن يبدلهما ربهما خيرا منه زكاة وأقرب رحما\nوحنانا من لدنا وزكاة وكان تقيا\nوجعلني مباركا أين ما كنت وأوصاني بالصلاة والزكاة ما دمت حيا\nوكان يأمر أهله بالصلاة والزكاة وكان عند ربه مرضيا\nوجعلناهم أئمة يهدون بأمرنا وأوحينا إليهم فعل الخيرات وإقام الصلاة وإيتاء الزكاة وكانوا لنا عابدين\nالذين إن مكناهم في الأرض أقاموا الصلاة وآتوا الزكاة وأمروا بالمعروف ونهوا عن المنكر ولله عاقبة الأمور\nوجاهدوا في الله حق جهاده هو اجتباكم وما جعل عليكم في الدين من حرج ملة أبيكم إبراهيم هو سماكم المسلمين من قبل وفي هذا ليكون الرسول شهيدا عليكم وتكونوا شهداء على الناس فأقيموا الصلاة وآتوا الزكاة واعتصموا بالله هو مولاكم فنعم المولى ونعم النصير\nوالذين هم للزكاة فاعلون\nرجال لا تلهيهم تجارة ولا بيع عن ذكر الله وإقام الصلاة وإيتاء الزكاة يخافون يوما تتقلب فيه القلوب والأبصار\nوأقيموا الصلاة وآتوا الزكاة وأطيعوا الرسول لعلكم ترحمون\nالذين يقيمون الصلاة ويؤتون الزكاة وهم بالآخرة هم يوقنون\nوما آتيتم من ربا ليربو في أموال الناس فلا يربو عند الله وما آتيتم من زكاة تريدون وجه الله فأولئك هم المضعفون\nالذين يقيمون الصلاة ويؤتون الزكاة وهم بالآخرة هم يوقنون\nوقرن في بيوتكن ولا تبرجن تبرج الجاهلية الأولى وأقمن الصلاة وآتين الزكاة وأطعن الله ورسوله إنما يريد الله ليذهب عنكم الرجس أهل البيت ويطهركم تطهير\nالذين لا يؤتون الزكاة وهم بالآخرة هم كافرون\nأأشفقتم أن تقدموا بين يدي نجواكم صدقات فإذ لم تفعلوا وتاب الله عليكم فأقيموا الصلاة وآتوا الزكاة وأطيعوا الله ورسوله والله خبير بما تعملون\nإن ربك يعلم أنك تقوم أدنى من ثلثي الليل ونصفه وثلثه وطائفة من الذين معك والله يقدر الليل والنهار علم أن لن تحصوه فتاب عليكم فاقرءوا ما تيسر من القرآن علم أن سيكون منكم مرضى وآخرون يضربون في الأرض يبتغون من فضل الله وآخرون يقاتلون في سبيل الله فاقرءوا ما تيسر منه وأقيموا الصلاة وآتوا الزكاة وأقرضوا الله قرضا حسنا وما تقدموا لأنفسكم من خير تجدوه عند الله هو خيرا وأعظم أجرا واستغفروا الله إن الله غفور رحيم\nوما أمروا إلا ليعبدوا الله مخلصين له الدين حنفاء ويقيموا الصلاة ويؤتوا الزكاة وذلك دين القيمة\n')], '__version__': 1}</properties>
+		<properties node_id="1" format="literal">{'autocommit': True, 'controlAreaVisible': True, 'method_index': 0, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\xff\xff\xff\xff\xff\xff\xff\xf8\x00\x00\x05V\x00\x00\x02\xd8\x00\x00\x00\x00\x00\x00\x00\x17\x00\x00\x05U\x00\x00\x02\xd7\x00\x00\x00\x00\x02\x00\x00\x00\x05V\x00\x00\x00\x00\x00\x00\x00\x17\x00\x00\x05U\x00\x00\x02\xd7', 'selection': 0, 'hdp': {'K': 15, 'T': 150, 'alpha': 1, 'eta': 0.01, 'gamma': 1, 'kappa': 1, 'tau': 64}, 'lda': {'num_topics': 1}, 'lsi': {'num_topics': 10}, 'nmf': {'num_topics': 10}, '__version__': 2, 'context_settings': []}</properties>
+		<properties node_id="2" format="literal">{'controlAreaVisible': True, 'freq_threshold': 1, 'node_type': 1, 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x01\x98\x00\x00\x00\xd1\x00\x00\x02\xc9\x00\x00\x01\xce\x00\x00\x01\x99\x00\x00\x00\xf0\x00\x00\x02\xc8\x00\x00\x01\xcd\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x01\x99\x00\x00\x00\xf0\x00\x00\x02\xc8\x00\x00\x01\xcd', 'threshold': 1, 'window_size': 1, '__version__': 1}</properties>
+		<properties node_id="3" format="pickle">gASVvgQAAAAAAAB9lCiMCmF1dG9jb21taXSUiIwSY29udHJvbEFyZWFWaXNpYmxllIiME3NhdmVk
+V2lkZ2V0R2VvbWV0cnmUQ0IB2dDLAAMAAAAAAQUAAABTAAAFLAAAAmYAAAEGAAAAcgAABSsAAAJl
+AAAAAAAAAAAFVgAAAQYAAAByAAAFKwAAAmWUjA5zdG9yZWRzZXR0aW5nc5R9lCiMBG5hbWWUjACU
+jA1wcmVwcm9jZXNzb3JzlF2UKIwUcHJlcHJvY2Vzcy50cmFuc2Zvcm2UfZSMB21ldGhvZHOUXZRL
+AWFzhpSME3ByZXByb2Nlc3MudG9rZW5pemWUfZQojAZtZXRob2SUSwOMB3BhdHRlcm6UjANcdyuU
+dYaUjBFwcmVwcm9jZXNzLmZpbHRlcpR9lCiMB2Fic19lbmSUSwqMCWFic19zdGFydJRLAYwJZnJl
+cV90eXBllEsAjAhpbmNsX251bZSJjAtpbnZhbGlkYXRlZJRHP9b1QPxNJKCMCGxhbmd1YWdllIwG
+QXJhYmljlIwHbHhfbGlzdJRdlIweb3Jhbmdld2lkZ2V0LnV0aWxzLmZpbGVkaWFsb2dzlIwKUmVj
+ZW50UGF0aJSTlCmBlH2UKIwHYWJzcGF0aJSMLUM6L1VzZXJzL0hQL0Rlc2t0b3AvTmV3IFRleHQg
+RG9jdW1lbnQgKDMpLnR4dJSMBnByZWZpeJROjAdyZWxwYXRolE6MBXRpdGxllGgIjAVzaGVldJRo
+CIwLZmlsZV9mb3JtYXSUTnViYYwHbHhfcGF0aJRoJIwHbWV0aG9kc5RdlChLAEsCSwNljAhuX3Rv
+a2Vuc5RLZIwHcGF0dGVybpSMW1wufCx8Onw7fCF8XD98XCh8XCl8XHx8XCt8XCd8XCJ84oCYfOKA
+mXzigJx84oCdfFwnfFzigJl84oCmfFwtfOKAk3zigJR8XCR8JnxcKnw+fDx8XC98XFt8XF2UjAhw
+b3NfdGFnc5SMCU5PVU4sVkVSQpSMB3JlbF9lbmSURz/szMzMzMzNjAlyZWxfc3RhcnSURz+5mZmZ
+mZmajAdzd19saXN0lF2UKGgjKYGUfZQoaCaMIEM6L1VzZXJzL0hQL0Rlc2t0b3AvU3RvcHdvcmQu
+dHh0lGgoTmgpTmgqaAhoK2gIaCxOdWJoIymBlH2UKGgmjDhEOi9DYWxsIGZvciBQYXBlcnMvSU1F
+Rk0vU2hhcmlhaCBBbmFseXRpY3MvU3RvcCBXb3JkLnR4dJRoKE5oKU5oKmgIaCtoCGgsTnViaCMp
+gZR9lChoJowtQzovVXNlcnMvSFAvRGVza3RvcC9OZXcgVGV4dCBEb2N1bWVudCAoMykudHh0lGgo
+TmgpTmgqaAhoK2gIaCxOdWJljAdzd19wYXRolGg5dYaUjBRwcmVwcm9jZXNzLm5vcm1hbGl6ZZR9
+lCiMEWxlbW1hZ2VuX2xhbmd1YWdllIwHRW5nbGlzaJSMBm1ldGhvZJRLAIwRc25vd2JhbGxfbGFu
+Z3VhZ2WUjAZBcmFiaWOUjA91ZHBpcGVfbGFuZ3VhZ2WUjAZBcmFiaWOUjBB1ZHBpcGVfdG9rZW5p
+emVylIl1hpRldYwLX192ZXJzaW9uX1+USwN1Lg==
+</properties>
+		<properties node_id="4" format="pickle">gASV+wMAAAAAAAB9lCiMC2F1dG9fY29tbWl0lIiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjA5sYXlv
+dXRfZGVuc2l0eZRLMowJbWFya19ob3BzlEsBjA1tYXJrX21heF9jb25ulEsFjA1tYXJrX21pbl9j
+b25ulEsFjA5tYXJrX21vc3RfY29ubpRLAYwPb2JzZXJ2ZV93ZWlnaHRzlIiME3NhdmVkV2lkZ2V0
+R2VvbWV0cnmUQ0IB2dDLAAMAAP/////////4AAAFVgAAAtgAAAAAAAAAFwAABVUAAALXAAAAAAIA
+AAAFVgAAAAAAAAAXAAAFVQAAAteUjAlzZWxlY3Rpb26UTowPdmlzdWFsX3NldHRpbmdzlH2UKIwF
+Rm9udHOUjBBOdW1lcmljYWwgbGVnZW5klIwJRm9udCBzaXpllIeUSw1oDowSQ2F0ZWdvcmljYWwg
+bGVnZW5klGgQh5RLDWgOjAVMYWJlbJRoEIeUSw1oDowFVGl0bGWUaBCHlEsNaA6MC0ZvbnQgZmFt
+aWx5lIwLRm9udCBmYW1pbHmUh5SMB0NhbGlicmmUdYwFZ3JhcGiUfZQojAthbHBoYV92YWx1ZZRL
+gIwNY2xhc3NfZGVuc2l0eZSIjAplZGdlX3dpZHRolEsBjAtqaXR0ZXJfc2l6ZZRLAIwTbGFiZWxf
+b25seV9zZWxlY3RlZJSJjBRsYWJlbF9zZWxlY3RlZF9lZGdlc5SIjAtwb2ludF93aWR0aJRLFIwU
+cmVsYXRpdmVfZWRnZV93aWR0aHOUiIwRc2hvd19lZGdlX3dlaWdodHOUiYwJc2hvd19ncmlklImM
+C3Nob3dfbGVnZW5klIl1jAtfX3ZlcnNpb25fX5RLAYwQY29udGV4dF9zZXR0aW5nc5RdlCiMFW9y
+YW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZhbHVlc5R9lCiMCmF0dHJf
+Y29sb3KUjA53b3JkX2ZyZXF1ZW5jeZRLZoaUjAphdHRyX2xhYmVslIwEd29yZJRLZ4aUjAphdHRy
+X3NoYXBllE5K/v///4aUjAlhdHRyX3NpemWUaDRLZoaUaBx9lGgpSwF1jAphdHRyaWJ1dGVzlH2U
+jA53b3JkX2ZyZXF1ZW5jeZRLAnOMBW1ldGFzlH2UjAR3b3JklEsDc3ViaC4pgZR9lChoMX2UKIwK
+YXR0cl9jb2xvcpROSv7///+GlIwKYXR0cl9sYWJlbJSMBWxhYmVslEtnhpSMCmF0dHJfc2hhcGWU
+Tkr+////hpSMCWF0dHJfc2l6ZZROSv7///+GlIwFZ3JhcGiUfZRoKUsBdWg+fZRoQX2UaEpLA3N1
+YmV1Lg==
+</properties>
+		<properties node_id="5" format="pickle">gASVtwAAAAAAAAB9lCiMEmNvbnRyb2xBcmVhVmlzaWJsZZSIjBNzYXZlZFdpZGdldEdlb21ldHJ5
+lENCAdnQywADAAAAAAABAAAAEAAABVYAAALnAAAAAgAAAC8AAAVVAAAC5gAAAAAAAAAABVYAAAAC
+AAAALwAABVUAAALmlIwOc2VsZWN0ZWRfd29yZHOUj5SMC3dvcmRzX2NvbG9ylIiMCndvcmRzX3Rp
+bHSUSwCMC19fdmVyc2lvbl9flEsBdS4=
+</properties>
+		<properties node_id="6" format="literal">{'add_type_annotations': True, 'auto_save': False, 'controlAreaVisible': True, 'filter': 'Microsoft Excel spreadsheet (*.xlsx)', 'savedWidgetGeometry': b'\x01\xd9\xd0\xcb\x00\x03\x00\x00\x00\x00\x028\x00\x00\x01\x0c\x00\x00\x035\x00\x00\x01\xad\x00\x00\x029\x00\x00\x01+\x00\x00\x034\x00\x00\x01\xac\x00\x00\x00\x00\x00\x00\x00\x00\x05V\x00\x00\x029\x00\x00\x01+\x00\x00\x034\x00\x00\x01\xac', 'stored_name': 'Zakat Dataset.xlsx', 'stored_path': '.', '__version__': 3}</properties>
+		<properties node_id="7" format="pickle">gASVtgEAAAAAAAB9lCiMCWF1dG9fc2F2ZZSJjBJjb250cm9sQXJlYVZpc2libGWUiIwGZmlsdGVy
+lIwhUGFqZWsgbmV0d29yayBmaWxlIGZvcm1hdCAoKi5uZXQplIwTc2F2ZWRXaWRnZXRHZW9tZXRy
+eZRDQgHZ0MsAAwAAAAACOAAAAQsAAAObAAABrwAAAjkAAAEqAAADmgAAAa4AAAAAAAAAAAVWAAAC
+OQAAASoAAAOaAAABrpSMC3N0b3JlZF9uYW1llIwnU2hhcmlhaCBhbmFseXRpY3MgemFrYXQgLSBh
+bGwgd29yZHMubmV0lIwLc3RvcmVkX3BhdGiUjAEulIwLX192ZXJzaW9uX1+USwGMEGNvbnRleHRf
+c2V0dGluZ3OUXZSMFW9yYW5nZXdpZGdldC5zZXR0aW5nc5SMB0NvbnRleHSUk5QpgZR9lCiMBnZh
+bHVlc5R9lCiMDmxhYmVsX3ZhcmlhYmxllIwEd29yZJRLZ4aUaAtLAXWMCmF0dHJpYnV0ZXOUfZQo
+jA53b3JkX2ZyZXF1ZW5jeZRLAowFR3JvdXCUSwF1jAVtZXRhc5R9lGgWSwNzdWJhdS4=
+</properties>
+	</node_properties>
+	<session_state>
+		<window_groups />
+	</session_state>
+</scheme>
